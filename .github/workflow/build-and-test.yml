@@ -1,0 +1,11 @@
+name: test_ci
+on:
+  workflow_dispatch:
+jobs:
+  testing-jobs:
+    runs-on: windows-latest
+    steps:
+      - name: code-check
+        uses: actions/checkout@v4
+      - name: pythoncheck
+        run: python --version
